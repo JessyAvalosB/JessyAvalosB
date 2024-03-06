@@ -12,6 +12,9 @@
 ![](https://github-readme-streak-stats.herokuapp.com/?user=jessyavalos1615&theme=dark&hide_border=false)<br/>
 ![](https://github-readme-stats.vercel.app/api/top-langs/?username=jessyavalos1615&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
 
+# 🧭 Roadmaps:
+[![roadmap.sh](https://api.roadmap.sh/v1-badge/wide/65e788a5d8455747573b9c62?variant=dark&roadmaps=frontend%2Creact%2Cnodejs%2Ctypescript)](https://roadmap.sh)
+
 ## 🏆 GitHub Trophies
 ![](https://github-profile-trophy.vercel.app/?username=jessyavalos1615&theme=nord&no-frame=false&no-bg=false&margin-w=4)
 
