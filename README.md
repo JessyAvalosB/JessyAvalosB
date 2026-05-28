@@ -1,6 +1,8 @@
 # Hey, I'm Jessy 👋
 ### Software Engineer · Frontend Architect
 
+[![LinkedIn](https://skillicons.dev/icons?i=linkedin)](https://www.linkedin.com/in/jessyavalosb)
+
 ---
 
 ## 💫 About Me
@@ -11,19 +13,6 @@
 - 💬 Ask me about React, Next.js, TypeScript or frontend architecture.
 
 ---
-
-<!--
-## 🌐 Socials (temporarily disabled):
-[![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://facebook.com/jessy.avalosbarrales)
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/jessy.avalos.b)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/jessy-avalos-barrales)
-[![Medium](https://img.shields.io/badge/Medium-12100E?logo=medium&logoColor=white)](https://medium.com/@@jessyavalos16)
-[![Pinterest](https://img.shields.io/badge/Pinterest-%23E60023.svg?logo=Pinterest&logoColor=white)](https://pinterest.com/jessyavalos16)
-[![Twitter](https://img.shields.io/badge/Twitter-%231DA1F2.svg?logo=Twitter&logoColor=white)](https://twitter.com/@JessyAvalosB)
-
-
----
--->
 
 ## 💻 Tech Stack
 
