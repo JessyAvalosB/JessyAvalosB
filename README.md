@@ -1,59 +1,60 @@
-# Hey, I'm Jessy 👋
-### Software Engineer · Frontend Architect
+# Jessy Avalos Barrales
+
+### Senior Frontend Engineer · React, Next.js, TypeScript
 
 [![LinkedIn](https://skillicons.dev/icons?i=linkedin)](https://www.linkedin.com/in/jessyavalosb)
 
----
+7+ years building and owning web applications end to end: architecture, data layer, testing, observability and analytics.
+Co-founder of a small startup running a POS and a clinical CRM in daily production.
 
-## 💫 About Me
-
-- 🔭 Building scalable frontend systems and clinical CRM platforms with complex data relationships.
-- 🧩 Focused on TypeScript architecture, schema validation, and clean data modeling.
-- 🤖 Exploring local LLM optimization — high-performance, low-latency inference setups.
-- 💬 Ask me about React, Next.js, TypeScript or frontend architecture.
+📍 Colima, México (UTC-6) · U.S. citizen · Open to remote roles (contract or full-time)
 
 ---
 
-## 💻 Tech Stack
+## What I work on
 
-### 🖥️ Frontend
-[![Frontend-Skills](https://skillicons.dev/icons?i=ts,js,react,nextjs,tailwind,html,css)](https://skillicons.dev)
+- **Subscription e-commerce.** Led a multistep review platform built from scratch in Next.js (App Router), serving 4 subscription programs with eligibility checks and dynamic forms.
+- **Data layer and reliability.** Merged 3 redundant data-fetching flows into a single request behind a shared context, and defined 116 typed error codes across 5 application flows.
+- **Quality.** Raised Jest line coverage from ~60% to ~75% (270+ tests) in a pnpm microfrontend architecture with shared component libraries.
+- **Accessibility.** Focus management, keyboard operability, accessible names and contrast fixes on a React web console.
+- **Own products ([SpartansDev](#spartansdev)).** A multi-branch POS/inventory platform and a clinical CRM, with CI/CD and cloud costs kept under USD 35 per month.
+- **AI-assisted development.** Daily workflow with Claude Code: parallel tickets with git worktrees, a model-driven review plus my own manual review on every change.
 
-### ⚙️ Backend & APIs
-[![Backend-Skills](https://skillicons.dev/icons?i=nodejs,express,graphql,py)](https://skillicons.dev)
+### SpartansDev
 
-### 🗄️ Databases & ORM
-[![DB-ORM-Skills](https://skillicons.dev/icons?i=postgres,mongodb,mysql,prisma)](https://skillicons.dev)
+Three-person startup, co-founded in 2025. I own the frontend architecture, CI/CD and engineering standards.
 
-### ☁️ Cloud & Infra
-[![Cloud-Infra-Skills](https://skillicons.dev/icons?i=aws,gcp,firebase)](https://skillicons.dev)
-
-### 🛠️ Tools & Workflow
-![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white)
-![ESLint](https://img.shields.io/badge/ESLint-4B3263?style=for-the-badge&logo=eslint&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-![Swagger](https://img.shields.io/badge/-Swagger-%23Clojure?style=for-the-badge&logo=swagger&logoColor=white)
-![Jira](https://img.shields.io/badge/jira-%230A0FFF.svg?style=for-the-badge&logo=jira&logoColor=white)
-![JWT](https://img.shields.io/badge/JWT-black?style=for-the-badge&logo=JSON%20web%20tokens)
+- **POS / inventory:** product variants, location-based inventory, branch management, sales, cash-register closing, receipts.
+- **Clinical CRM:** Next.js, Prisma and Zod schema validation, with billing, contracts, scheduling and PDF reporting.
+- **Shared tooling:** reusable design system (data table, dialogs, forms), ESLint, Prettier, Husky and GitHub Actions across repositories.
 
 ---
 
-## 📊 GitHub Stats
+## Tech
 
-[![Ashutosh's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=JessyAvalosB&bg_color=0d1117&color=58a6ff&line=1f6feb&point=58a6ff&area=true&hide_border=true)](https://github.com/ashutosh00710/github-readme-activity-graph)
+[![Core](https://skillicons.dev/icons?i=react,nextjs,ts,nodejs,nestjs,prisma,postgres)](https://skillicons.dev)
 
----
- 
-## 🧭 Roadmaps
-[![roadmap.sh](https://api.roadmap.sh/v1-badge/wide/65e788a5d8455747573b9c62?variant=dark&roadmaps=frontend%2Creact%2Cnodejs%2Ctypescript)](https://roadmap.sh)
- 
----
- 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight)
+| | |
+|---|---|
+| **Frontend** | Next.js (App Router), React, TypeScript, Redux, Zustand, React Hook Form, Chakra UI, Tailwind CSS, i18n, accessibility |
+| **Backend and data** | Node.js, NestJS, REST APIs, Prisma, Zod, PostgreSQL |
+| **Testing and tooling** | Jest, Cypress, Storybook, GitHub Actions, ESLint, Prettier, Husky, pnpm monorepos, GCP |
+| **AI-assisted dev** | Claude Code |
 
 ---
 
-![Jokes Card](https://readme-jokes.vercel.app/api)
+## How I work
+
+- Typed contracts at the boundaries: TypeScript end to end and Zod validation on inputs.
+- Tests on the critical paths, and errors that are named and traceable in production.
+- Written documentation for the people who come after me, and code reviews that mentor.
 
 ---
+
+## Languages
+
+Spanish (native) · English (B1–B2)
+
+## Contact
+
+[LinkedIn](https://www.linkedin.com/in/jessyavalosb)
